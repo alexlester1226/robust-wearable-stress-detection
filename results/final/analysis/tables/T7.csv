@@ -1,0 +1,61 @@
+Group,Comparison,Mean diff,Better,Worse,p,p (Holm),Significant
+Clean: ours vs literature,"CatBoost B vs Bobade ANN, chest",0.007408364096656595,5,5,0.4445867389117455,1.0,no
+Clean: ours vs literature,"CatBoost B vs Schmidt RF, chest",0.01607530308633829,6,3,0.21352435403618242,1.0,no
+Clean: ours vs literature,"CatBoost B vs Bobade ANN, wrist",-0.0020436135000476917,7,5,0.6377408148532104,1.0,no
+Clean: ours vs literature,"CatBoost B vs Schmidt RF, wrist",0.02474109975378079,5,2,0.12819017434510785,1.0,no
+Clean: ours vs literature,"CatBoost B vs Bobade ANN, both",0.007556780200819772,5,2,0.49819405658410876,1.0,no
+Clean: ours vs literature,"CatBoost B vs Schmidt RF, both",0.022853682552136156,3,0,0.10880943004054569,1.0,no
+Clean: ours vs literature,"Dual CNN-GRU A vs Bobade ANN, chest",-0.05320760555054654,4,8,0.059739015455392376,1.0,no
+Clean: ours vs literature,"Dual CNN-GRU A vs Bobade ANN, wrist",0.02594923358696839,9,3,0.11652382807949316,1.0,no
+Clean: ours vs literature,"Dual CNN-GRU A vs Bobade ANN, both",-0.047055974072655965,3,10,0.019186654647626426,0.8058394952003098,no
+Clean: sensor sets,"Schmidt RF, chest vs wrist",0.04304695241698926,6,6,0.5299679515725745,1.0,no
+Clean: sensor sets,"Schmidt RF, both vs chest",0.0023426794546032395,6,2,0.48330324160257043,1.0,no
+Clean: sensor sets,"Bobade ANN, chest vs wrist",0.02492917815284247,8,5,0.38235208985751545,1.0,no
+Clean: sensor sets,"Bobade ANN, both vs chest",0.00897264281623793,8,4,0.6948866023724733,1.0,no
+Clean: sensor sets,"CatBoost B, chest vs wrist",0.03438115574954676,6,4,0.3586391704612435,1.0,no
+Clean: sensor sets,"CatBoost B, both vs chest",0.009121058920401107,4,2,0.24886387493792206,1.0,no
+Clean: sensor sets,"Dual CNN-GRU A, chest vs wrist",-0.054227660984672466,4,9,0.17295491798842066,1.0,no
+Clean: sensor sets,"Dual CNN-GRU A, both vs chest",0.015124274294128503,7,7,0.8260910288588201,1.0,no
+Clean: B vs A,"CatBoost B vs A, chest",0.01298925296126053,6,2,0.0687035743228782,1.0,no
+Clean: B vs A,"CatBoost B vs A, wrist",0.005351396684985684,3,0,0.10880943004054569,1.0,no
+Clean: B vs A,"CatBoost B vs A, both",0.011316783499389405,3,0,0.10880943004054569,1.0,no
+Clean: B vs A,"Dual CNN-GRU B vs A, chest",-0.0638551860349713,2,9,0.04085984371280629,1.0,no
+Clean: B vs A,"Dual CNN-GRU B vs A, wrist",-0.024956864768832698,2,4,0.17295491798842066,1.0,no
+Clean: B vs A,"Dual CNN-GRU B vs A, both",-0.03393556552196065,5,6,0.6566419342620566,1.0,no
+Clean: B vs A,"SE-CNN B vs A, chest",-0.06255909245466383,2,12,0.030327342511675306,1.0,no
+Clean: B vs A,"SE-CNN B vs A, wrist",-0.01940662443210642,3,8,0.2860033840207056,1.0,no
+Clean: B vs A,"SE-CNN B vs A, both",-0.00046028737319646996,5,5,0.9593536340401635,1.0,no
+50% loss: B vs A,"Dual CNN-GRU B vs A, wrist models, wrist loss, ffill",0.0927566541837605,14,1,0.0001220703125,0.006591796875,yes
+50% loss: B vs A,"Dual CNN-GRU B vs A, chest models, chest loss, ffill",-0.039789908293542474,6,9,0.207763671875,1.0,no
+50% loss: B vs A,"Dual CNN-GRU B vs A, both models, wrist loss, ffill",-0.026976907165925823,6,6,1.0,1.0,no
+50% loss: B vs A,"Dual CNN-GRU B vs A, both models, all loss, ffill",0.00042236133587264155,7,6,0.5524933360016062,1.0,no
+50% loss: B vs A,"SE-CNN B vs A, wrist models, wrist loss, ffill",0.17156311353385306,15,0,6.103515625e-05,0.003662109375,yes
+50% loss: B vs A,"SE-CNN B vs A, chest models, chest loss, ffill",0.1071739818969118,13,2,0.00152587890625,0.07476806640625,no
+50% loss: B vs A,"SE-CNN B vs A, both models, wrist loss, ffill",-0.01487989105252067,3,6,0.44126813332892967,1.0,no
+50% loss: B vs A,"SE-CNN B vs A, both models, all loss, ffill",0.01293403171647962,10,5,0.30279541015625,1.0,no
+50% loss: B vs A,"CatBoost B vs A, wrist models, wrist loss, keepnan",-0.11415651569568794,1,14,0.0001220703125,0.006591796875,yes
+50% loss: B vs A,"CatBoost B vs A, both models, wrist loss, keepnan",0.18963120361196253,15,0,6.103515625e-05,0.003662109375,yes
+50% loss: B vs A,"CatBoost B vs A, both models, all loss, keepnan",0.1791765628206291,15,0,6.103515625e-05,0.003662109375,yes
+50% loss: ours vs literature,"Dual CNN-GRU B vs Bobade ANN, wrist models, wrist loss",0.010946396252735894,10,4,0.15781136896845493,1.0,no
+50% loss: ours vs literature,"Dual CNN-GRU B vs Schmidt RF, wrist models, wrist loss",0.047215227429444555,9,2,0.07536823868947248,1.0,no
+50% loss: ours vs literature,"SE-CNN B vs Bobade ANN, wrist models, wrist loss",-0.0012404520034938749,10,4,0.39672623294506304,1.0,no
+50% loss: ours vs literature,"SE-CNN B vs Schmidt RF, wrist models, wrist loss",0.03502837917321479,9,4,0.31089682851661204,1.0,no
+50% loss: ours vs literature,"CatBoost B vs Bobade ANN, chest models, chest loss",0.0345183217281996,11,3,0.011007912955186742,0.4843481700282167,no
+50% loss: ours vs literature,"CatBoost B vs Schmidt RF, chest models, chest loss",0.020557788086382325,6,3,0.1730709208049953,1.0,no
+50% loss: ours vs literature,"CatBoost B vs Bobade ANN, both models, wrist loss",0.01795626134726458,11,1,0.012063323418854825,0.5187229070107575,no
+50% loss: ours vs literature,"CatBoost B vs Schmidt RF, both models, wrist loss",0.03251848681823351,7,2,0.12320491142034008,1.0,no
+50% loss: ours vs literature,"CatBoost B vs Bobade ANN, both models, all loss",0.027881128784832496,12,1,0.01074678300534386,0.4836052352404737,no
+50% loss: ours vs literature,"CatBoost B vs Schmidt RF, both models, all loss",0.03662107108978543,5,1,0.04639946187090461,1.0,no
+50% loss: ours vs literature,"Dual CNN-GRU B vs Behinaein, wrist models, wrist loss",0.30753762274740104,15,0,6.103515625e-05,0.003662109375,yes
+50% loss: ours vs literature,"SE-CNN B vs Behinaein, wrist models, wrist loss",0.2953507744911713,15,0,6.103515625e-05,0.003662109375,yes
+50% loss: ours vs literature,"Dual CNN-GRU B vs Behinaein, chest models, chest loss",0.23153241041642547,14,1,0.0001220703125,0.006591796875,yes
+50% loss: ours vs literature,"SE-CNN B vs Behinaein, chest models, chest loss",0.2563873690919825,15,0,6.103515625e-05,0.003662109375,yes
+50% loss: ours vs literature,"Dual CNN-GRU A vs Behinaein, wrist models, wrist loss",0.21478096856364057,13,2,0.00042724609375,0.0213623046875,yes
+50% loss: ours vs literature,"SE-CNN A vs Behinaein, wrist models, wrist loss",0.12378766095731818,13,2,0.00201416015625,0.0966796875,no
+50% loss: ours vs literature,"Dual CNN-GRU A vs Behinaein, chest models, chest loss",0.271322318709968,14,1,0.0001220703125,0.006591796875,yes
+50% loss: ours vs literature,"SE-CNN A vs Behinaein, chest models, chest loss",0.14921338719507068,13,2,0.00335693359375,0.15777587890625,no
+Imputation,"Dual CNN-GRU A chest: PCHIP spline vs ffill, 50% chest loss",0.0031935892696564124,9,3,0.15793931050013033,1.0,no
+Imputation,"SE-CNN A chest: PCHIP spline vs ffill, 50% chest loss",0.011668229353614482,13,1,0.004285695299481487,0.19714198377614842,no
+Imputation,"Behinaein chest: PCHIP spline vs ffill, 50% chest loss",0.00674864232296063,11,4,0.03533935546875,1.0,no
+Imputation,"Schmidt RF chest: PCHIP spline vs ffill, 50% chest loss",0.002096616565040706,6,2,0.32698934959801507,1.0,no
+Imputation,"Dual CNN-GRU A wrist: PCHIP spline vs ffill, 50% wrist loss",0.006823680100986366,9,3,0.08437944259396048,1.0,no

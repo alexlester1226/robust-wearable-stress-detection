@@ -1,0 +1,6 @@
+Method,Sensors,Published macro-F1,Published acc.,Our macro-F1,Our acc.,Source
+Schmidt RF,Chest,0.9044,0.9201,0.940848453090544,0.9500959692898272,"Schmidt et al. 2018, RF, chest physiological"
+Schmidt RF,Wrist,0.861,0.8833,0.9037199076006792,0.920345489443378,"Schmidt et al. 2018, RF, wrist physiological"
+Schmidt RF,Both,0.8602,0.8791,0.943326444033504,0.9520153550863724,"Schmidt et al. 2018, RF, all physiological"
+Bobade ANN,Both,0.9424,0.9521,0.957797094595852,0.9644913627639156,"Bobade & Vani 2020, ANN, chest + wrist (incl. ACC, EMG)"
+Behinaein,Chest,0.697,0.804,0.7469443821484638,0.7796451914098973,"Behinaein et al. 2021, chest ECG, no calibration"

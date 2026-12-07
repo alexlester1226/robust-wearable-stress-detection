@@ -1,0 +1,15 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Dataset and caches (download WESAD yourself, see README)
+WESAD/
+data/
+
+# Outputs of new runs (results/final/ is tracked)
+results/*
+!results/final/
+results/final/checkpoints/
+results/final/logs/

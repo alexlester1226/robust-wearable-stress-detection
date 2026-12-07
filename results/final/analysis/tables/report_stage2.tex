@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Wrist-only, wrist loss} & \multicolumn{3}{c}{Chest-only, chest loss} & \multicolumn{3}{c}{Chest+wrist, wrist loss} & \multicolumn{3}{c}{Chest+wrist, both lose} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+Method & 0\% & 25\% & 50\% & 0\% & 25\% & 50\% & 0\% & 25\% & 50\% & 0\% & 25\% & 50\% \\
+\midrule
+Schmidt RF & .904 & .891 & .879 & .941 & .937 & .929 & .943 & .942 & .939 & .943 & .941 & .935 \\
+Bobade ANN & .925 & .921 & .911 & .948 & .928 & .913 & .958 & .951 & .951 & .958 & .953 & .941 \\
+Behinaein & .786 & .712 & .627 & .747 & .702 & .599 & -- & -- & -- & -- & -- & -- \\
+\midrule
+CatBoost A & .922 & .923 & .913 & .942 & .943 & .936 & .953 & .952 & .952 & .953 & .952 & .950 \\
+CatBoost B & .930 & .924 & .918 & \textbf{.955} & \textbf{.954} & \textbf{.946} & \textbf{.964} & \textbf{.966} & \textbf{.968} & \textbf{.964} & \textbf{.967} & \textbf{.968} \\
+Dual CNN-GRU A & \textbf{.950} & .913 & .822 & .896 & .866 & .859 & .914 & .914 & .911 & .914 & .898 & .882 \\
+Dual CNN-GRU B & .930 & \textbf{.931} & \textbf{.924} & .846 & .841 & .832 & .891 & .894 & .894 & .891 & .886 & .885 \\
+SE-CNN A & .929 & .877 & .736 & .887 & .845 & .748 & .890 & .888 & .883 & .890 & .883 & .871 \\
+SE-CNN B & .912 & .921 & .910 & .835 & .848 & .849 & .891 & .882 & .873 & .891 & .884 & .888 \\
+\bottomrule
+\end{tabular}

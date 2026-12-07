@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Robust Wearable Stress Detection: Evaluating Sensor Trade-offs and Packet Loss Resilience"
+type: software
+authors:
+  - given-names: Alexander
+    family-names: Lester
+    affiliation: "Department of Electrical and Computer Engineering, Queen's University"
+  - given-names: Aryan Deepak
+    family-names: Gunjal
+    affiliation: "Department of Electrical and Computer Engineering, Queen's University"
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/alexlester1226/robust-wearable-stress-detection"
+abstract: >-
+  A benchmark of six wearable stress detectors on the WESAD dataset (binary
+  stress vs. non-stress, leave-one-subject-out over 15 subjects). Stage 1
+  compares chest, wrist and chest+wrist sensors on clean data; Stage 2
+  applies simulated burst packet loss (5-50 %) to the held-out subject.
+  Includes re-implemented literature baselines and loss-aware CatBoost,
+  dual-branch CNN-GRU and SE-CNN models.
+keywords:
+  - stress detection
+  - wearables
+  - WESAD
+  - physiological signals
+  - packet loss
+  - missing data
+  - robustness
+references:
+  - type: conference-paper
+    title: "Introducing WESAD, a Multimodal Dataset for Wearable Stress and Affect Detection"
+    authors:
+      - given-names: Philip
+        family-names: Schmidt
+      - given-names: Attila
+        family-names: Reiss
+      - given-names: Robert
+        family-names: Duerichen
+      - given-names: Claus
+        family-names: Marberger
+      - given-names: Kristof
+        family-names: Van Laerhoven
+    collection-title: "Proceedings of the 20th ACM International Conference on Multimodal Interaction (ICMI)"
+    year: 2018
+    doi: 10.1145/3242969.3242985

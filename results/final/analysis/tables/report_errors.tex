@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+ & \multicolumn{6}{c}{Wrist-only, wrist loss} & \multicolumn{6}{c}{Chest-only, chest loss} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-13}
+ & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{50\% loss} & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{50\% loss} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+Method & Acc & FNR & FPR & Acc & FNR & FPR & Acc & FNR & FPR & Acc & FNR & FPR \\
+\midrule
+Schmidt RF & .920 & .154 & .048 & .900 & .195 & .059 & .950 & .071 & .041 & .940 & .095 & .044 \\
+Bobade ANN & .937 & .103 & .047 & .925 & .126 & .052 & .957 & .071 & .031 & .926 & .101 & .062 \\
+Behinaein & .810 & .211 & .180 & .654 & .359 & .341 & .780 & .301 & .186 & .600 & .088 & .534 \\
+\midrule
+CatBoost A & .936 & .125 & .038 & .928 & .137 & .044 & .950 & .045 & .052 & .946 & .064 & .050 \\
+CatBoost B & .942 & .125 & .029 & .933 & .145 & .035 & .962 & .032 & .041 & .954 & .041 & .048 \\
+Dual CNN-GRU A & .958 & .055 & .037 & .834 & .049 & .215 & .911 & .096 & .086 & .880 & .171 & .098 \\
+Dual CNN-GRU B & .940 & .077 & .052 & .936 & .094 & .052 & .867 & .164 & .120 & .853 & .170 & .137 \\
+SE-CNN A & .940 & .077 & .053 & .744 & .055 & .341 & .905 & .158 & .068 & .822 & .527 & .030 \\
+SE-CNN B & .925 & .096 & .066 & .924 & .114 & .060 & .862 & .228 & .100 & .870 & .171 & .112 \\
+\bottomrule
+\end{tabular}

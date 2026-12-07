@@ -1,0 +1,14 @@
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{Clean} & \multicolumn{2}{c}{50\% loss} & & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Model & Sensors (fill) & A & B & A & B & $\Delta$ & $p_\text{Holm}$ \\
+\midrule
+CatBoost & Both (keepnan) & .953 & .964 & .776 & .961 & +0.186 & .004 \\
+CatBoost & Wrist (keepnan) & .922 & .930 & .726 & .609 & $-$0.117 & .007 \\
+Dual CNN-GRU & Wrist (ffill) & .950 & .930 & .822 & .924 & +0.102 & .007 \\
+Dual CNN-GRU & Chest (ffill) & .896 & .846 & .859 & .832 & $-$0.028 & 1 \\
+SE-CNN & Wrist (ffill) & .929 & .912 & .736 & .910 & +0.174 & .004 \\
+SE-CNN & Chest (ffill) & .887 & .835 & .748 & .849 & +0.101 & .075 \\
+\bottomrule
+\end{tabular}
