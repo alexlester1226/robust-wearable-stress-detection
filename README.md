@@ -1,7 +1,7 @@
 # Robust Wearable Stress Detection: Evaluating Sensor Trade-offs and Packet Loss Resilience
 
 Alexander Lester and Aryan Deepak Gunjal, Department of Electrical and Computer
-Engineering, Queen's University. ELEC 872: AI and Interactive Systems (Fall 2026).
+Engineering, Queen's University. 
 
 **Report:** [`report.pdf`](report.pdf)
 
